@@ -22,6 +22,12 @@
 
 <!-- HIDSPEC_PUBLISHED_PDFS_END -->
 
+## Research summary / 研究摘要
+
+HidSpec evaluates how large language models repair constraint programs when the problem statement omits rules enforced by the environment. Models query the feasibility of candidate solutions and revise their programs using the feedback. The benchmark adapts 48 combinatorial problems from DCP-Bench-Open. For each fixed task input, it checks complete feasible-set equivalence over a finite output domain, detecting both invalid solutions accepted and valid solutions rejected; optimization tasks also require matching objective directions and optimal solution sets. Analysis of query and revision traces identifies uninformative repeated queries, conflicts with known feedback, and revision regressions—behaviors termed Enigmatic Black-Box Disarray (EBBD). The accompanying preprint reports experiments with five language models.
+
+HidSpec 评测大语言模型在题面遗漏环境约束时的程序修复能力。模型自行选择候选方案、查询其可行性，并根据反馈修订程序。基准改编自 DCP-Bench-Open 的 48 道组合问题：对每道题的固定输入，在有限输出域内双向核对完整可行解集，识别被误放的违规方案和被误拒的合法方案；优化题还核对优化方向与最优解集。同时，HidSpec 分析查询与修订轨迹，定位无增量重复查询、已知反馈冲突和修订回退等“迷箱失序”（Enigmatic Black-Box Disarray，EBBD）行为。配套预印本报告了五个语言模型的实验。
+
 ## Code and experimental data / 代码与实验数据
 
 Download the complete code and experimental data from [Release v2-20261203](https://github.com/HinaSumiko6/HidSpec/releases/tag/v2-20261203).
